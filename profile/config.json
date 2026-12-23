@@ -1,0 +1,76 @@
+{
+  "username": "Tuan-Nghia",
+  "name": "Nghia",
+  "role": "Information Systems student aiming for AI Engineering and Data Analytics",
+  "location": "Hanoi, Vietnam",
+  "photo": "profile/avatar.jpg",
+  "photoCrop": { "x": 0.243, "y": 0.11, "size": 0.533 },
+  "about": [
+    { "message": "Preparing for HSK 3/HSKK and end-of-semester IT exams", "date": "2026" },
+    { "message": "Shipped a 9-page booking web app with Firebase and a Travel Explorer site", "date": "2026" },
+    { "message": "Started my Information Systems degree at Thuy Loi University (2025)", "date": "2025" }
+  ],
+  "stack": [
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "Bootstrap", "icon": "bootstrap" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "SQL Server", "icon": "microsoftsqlserver", "fallback": "database" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "VS Code", "icon": "visualstudiocode", "fallback": "code" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "GitHub Copilot", "icon": "githubcopilot" }
+  ],
+  "projects": [
+    {
+      "name": "sports-study-booking",
+      "url": "",
+      "description": "9-page sports field and group study room booking app with Firebase Auth and Firestore",
+      "tags": ["JavaScript", "Firebase", "Bootstrap"]
+    },
+    {
+      "name": "travel-explorer",
+      "url": "https://github.com/nghiabrawls4-gif/CSE122-MIDTERM-2551160796.git",
+      "description": "Responsive travel catalog with dynamic cart and regex checkout validation",
+      "tags": ["JavaScript", "HTML", "CSS"]
+    },
+    {
+      "name": "hotel-management-db",
+      "url": "https://github.com/nghiabrawls4-gif/ql-khachsan-nhom2.git",
+      "description": "Database design with ER/EER modeling, BCNF normalization and SQL Server queries",
+      "tags": ["SQL", "Database", "SQL Server"]
+    }
+  ],
+  "moreProjects": {
+    "name": "more-repositories",
+    "description": "Everything else I build lives on my GitHub profile.",
+    "tags": ["GitHub"]
+  },
+  "links": [
+    { "label": "Facebook", "handle": "ng.t.nghia.2025", "icon": "facebook", "url": "https://web.facebook.com/ng.t.nghia.2025" },
+    { "label": "GitHub", "handle": "Tuan-Nghia", "icon": "github", "url": "https://github.com/Tuan-Nghia" },
+    { "label": "Email", "handle": "nghiabrawls4@gmail.com", "icon": "gmail", "url": "mailto:nghiabrawls4@gmail.com" },
+    { "label": "Repositories", "handle": "all projects", "icon": "repo", "url": "https://github.com/Tuan-Nghia?tab=repositories" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FCF9F2",
+      "border": "#E6DEC8",
+      "text": "#1F1B13",
+      "muted": "#6B614B",
+      "accent": "#8C5E00",
+      "ramp": ["#F2ECE0", "#F6E1A8", "#EBC356", "#C99114", "#8C5E00"]
+    },
+    "dark": {
+      "card": "#13110C",
+      "border": "#2A2418",
+      "text": "#FAF6EC",
+      "muted": "#A39880",
+      "accent": "#F0C850",
+      "ramp": ["#211C12", "#4D3B14", "#8A6714", "#C99114", "#F0C850"]
+    }
+  }
+}
