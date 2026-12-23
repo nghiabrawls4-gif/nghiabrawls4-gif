@@ -8,11 +8,11 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Stack: C++, HTML5, CSS3, Bootstrap, JavaScript, SQL Server, Firebase, Git, GitHub, VS Code, Vercel, GitHub Copilot" width="100%"></picture>
 </div>
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 54 commits, 0 pull requests, 0 issues, 0 stars, 8 repositories" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats: 75 commits, 0 pull requests, 0 issues, 0 stars, 10 repositories" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Top languages by code size, 10 by 10 grid where each square is 1 percent" width="49%"></picture>
 </div>
 <div align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution graph for the last year. 63 contributions, current streak 1 days, longest streak 4 days" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution graph for the last year. 86 contributions, current streak 1 days, longest streak 4 days" width="100%"></picture>
 </div>
 <div align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-head-dark.svg"><img src="profile/cards/projects-head-light.svg" alt="Projects" width="100%"></picture>
