@@ -404,6 +404,7 @@ text{font-family:"JB",ui-monospace,Menlo,Consolas,monospace}
 <rect x="914" y="126" width="14" height="14" rx="3" fill="#211C12" class="a pop" style="animation-delay:1.06s"/>
 <rect x="914" y="143" width="14" height="14" rx="3" fill="#F0C850" class="a pop" style="animation-delay:1.07s"/>
 <rect x="914" y="160" width="14" height="14" rx="3" fill="#4D3B14" class="a pop" style="animation-delay:1.08s"/>
+<rect x="914" y="177" width="14" height="14" rx="3" fill="#211C12" class="a pop" style="animation-delay:1.09s"/>
 <rect x="844.5" y="90.5" width="17" height="17" rx="4" fill="none" stroke="#FAF6EC" stroke-width="2" class="a pop" style="animation-delay:1.80s"/>
 <rect x="844.5" y="107.5" width="17" height="17" rx="4" fill="none" stroke="#FAF6EC" stroke-width="2" class="a pop" style="animation-delay:1.92s"/>
 <rect x="844.5" y="124.5" width="17" height="17" rx="4" fill="none" stroke="#FAF6EC" stroke-width="2" class="a pop" style="animation-delay:2.04s"/>
@@ -418,7 +419,7 @@ text{font-family:"JB",ui-monospace,Menlo,Consolas,monospace}
 <text x="859" y="239" font-size="15" font-weight="400" fill="#A39880">more</text>
 <text x="975" y="100" font-size="15" font-weight="400" fill="#A39880" class="a fade" style="animation-delay:0.80s">total contributions</text>
 <text x="975" y="128" font-size="30" font-weight="700" fill="#FAF6EC" class="a fade" style="animation-delay:0.90s">87</text>
-<text x="975" y="152" font-size="15" font-weight="400" fill="#A39880" class="a fade" style="animation-delay:1.00s">Dec 21, 2025 - Dec 24, 2026</text>
+<text x="975" y="152" font-size="15" font-weight="400" fill="#A39880" class="a fade" style="animation-delay:1.00s">Dec 21, 2025 - Dec 25, 2026</text>
 <text x="975" y="176" font-size="15" font-weight="400" fill="#A39880" class="a fade" style="animation-delay:1.20s">current streak</text>
 <text x="975" y="204" font-size="30" font-weight="700" fill="#F0C850" class="a fade" style="animation-delay:1.30s">2 days</text>
 <text x="975" y="228" font-size="15" font-weight="400" fill="#A39880" class="a fade" style="animation-delay:1.40s">Dec 23, 2026 - Dec 24, 2026</text>
